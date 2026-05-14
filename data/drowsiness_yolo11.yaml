@@ -1,0 +1,14 @@
+path: dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: closed_eye
+  1: open_eye
+  2: yawn
+  3: no_yawn
+  4: phone
+  5: smoking
+  6: hand_face
+
